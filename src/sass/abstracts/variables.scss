@@ -1,0 +1,24 @@
+@use '../util' as *;
+
+:root {
+  // Colors
+  --neutral-900: #000;
+  --neutral-800: #303030;
+  --neutral-500: #808080;
+  --neutral-0: #fff;
+
+  // Font Family
+  --ff-sans: 'Inter', Helvetica, Arial, sans-serif;
+
+  // Font Sizes
+  --fs-900: #{rem(200)};
+  --fs-800: #{rem(100)};
+  --fs-700: #{rem(56)};
+  --fs-600: #{rem(40)};
+  --fs-500: #{rem(24)};
+  --fs-400: #{rem(20)};
+  --fs-300: #{rem(18)};
+  --fs-200: #{rem(16)};
+  --fs-100: #{rem(15)};
+  --fs-50: #{rem(10)};
+}

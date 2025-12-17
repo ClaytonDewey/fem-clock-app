@@ -1,0 +1,60 @@
+@use '../util' as *;
+
+.text-preset {
+  &-1 {
+    @include text-preset(var(--fs-800), 73%, 700, normal, rem(-2.5));
+    @include breakpoint(tablet) {
+      font-size: var(--fs-900);
+      letter-spacing: rem(-5);
+    }
+  }
+
+  &-2 {
+    @include text-preset(var(--fs-400), 120%, 700, normal, normal);
+    @include breakpoint(tablet) {
+      font-size: var(--fs-600);
+    }
+    @include breakpoint(desktop) {
+      font-size: var(--fs-700);
+    }
+  }
+
+  &-3 {
+    @include text-preset(var(--fs-400), 73%, 300, normal, normal);
+    @include breakpoint(tablet) {
+      font-size: var(--fs-600);
+    }
+  }
+
+  &-4 {
+    @include text-preset(var(--fs-100), 110%, 700, normal, rem(3));
+    @include breakpoint(tablet) {
+      font-size: var(--fs-500);
+      letter-spacing: rem(4.8);
+    }
+  }
+
+  &-5 {
+    @include text-preset(var(--fs-400), 110%, 400, normal, rem(3));
+  }
+
+  &-6 {
+    @include text-preset(var(--fs-300), 150%, 400, normal, normal);
+  }
+
+  &-7 {
+    @include text-preset(var(--fs-300), 150%, 700, normal, normal);
+  }
+
+  &-8 {
+    @include text-preset(var(--fs-200), 140%, 700, normal, rem(5));
+  }
+
+  &-9 {
+    @include text-preset(var(--fs-50), 150%, 400, normal, rem(2));
+    @include breakpoint(tablet) {
+      font-size: var(--fs-100);
+      letter-spacing: rem(3);
+    }
+  }
+}
